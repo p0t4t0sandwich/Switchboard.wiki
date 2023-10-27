@@ -1,4 +1,4 @@
-Config can be found under: <plugins/config>/TaterComms/tatercomms.config.yml
+Config can be found under: `<plugins/config>/TaterComms/tatercomms.config.yml`
 
 ## Server
 
